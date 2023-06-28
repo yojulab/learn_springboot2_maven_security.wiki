@@ -1,0 +1,1 @@
+- [Base64Encode](https://www.convertstring.com/ko/EncodeDecode/Base64Encode)
