@@ -1,5 +1,5 @@
-- [JWT(JSON Web Token)의 개념부터 구현까지 알아보기](https://pronist.dev/143)
-- refer : [SpringBoot + JWT + Security + JPA 인증 구현, JWT란?](https://aljjabaegi.tistory.com/659#)
+- offical : https://jwt.io/
+- refer : **[JWT(JSON Web Token)의 개념부터 구현까지 알아보기](https://pronist.dev/143)**, [SpringBoot + JWT + Security + JPA 인증 구현, JWT란?](https://aljjabaegi.tistory.com/659#)
 * JWT(Json Web Token)
 - header : signature 해싱 위한 알고리즘 정보
 - payload : 사용될 데이터
