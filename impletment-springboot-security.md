@@ -1,3 +1,7 @@
+### SecurityFilterChain
+![https://docs.spring.io/spring-security/reference/servlet/architecture.html](https://docs.spring.io/spring-security/reference/_images/servlet/architecture/securityfilterchain.png)
+
+### setup configurations
 - databases : https://www.erdcloud.com/d/5a4cwMAoBtkWEwBoe
    + https://github.com/yojulab/learn_springboot3_gradle_security/blob/main/Docs/Databases/DDL_Users_Auths.sql
    + https://github.com/yojulab/learn_springboot3_gradle_security/blob/main/Docs/Databases/DML_Users_Auths.sql
