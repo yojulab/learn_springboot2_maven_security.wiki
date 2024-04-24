@@ -4,9 +4,6 @@
 <%@ taglib prefix="sec" uri="http://www.springframework.org/security/tags" %>
 <sec:authentication property="principal" var="userDetailsBean" />
 
-```
-- sec:authorize
-```
 <sec:authorize access="isAnonymous()">
  <div>
    Needs Auths ROLE_ADMIN or ROLE_MANAGER
